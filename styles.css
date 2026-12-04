@@ -59,3 +59,41 @@ h2 { margin: 18px 0 15px; font-size: 1.5rem; }
   .hero { padding: 12px; }
   .learning-path { margin-left: 0; margin-right: 0; }
 }
+
+
+/* Final project: content pages, table, video, and feedback form */
+.inner-main { padding: 16px 8px 8px; }
+.page-intro { padding: 18px 22px; background: #f1f7ef; border-left: 5px solid var(--primary); }
+.page-intro h1 { margin: 2px 0 10px; font-size: 2rem; }
+.page-intro p:last-child { max-width: 75ch; }
+.detail-grid { display: grid; grid-template-columns: minmax(260px, 1fr) 1.1fr; align-items: center; gap: 24px; margin: 24px 0; }
+.detail-grid img { max-width: 100%; width: 100%; border: 1px solid var(--border); border-radius: 5px; }
+.detail-grid h2 { margin-top: 0; }
+.info-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+.info-panel { padding: 14px 18px; border: 1px solid var(--border); background: #fafcf8; border-radius: 5px; }
+.info-panel h2 { font-size: 1.12rem; margin: 4px 0 8px; }
+.table-section,.video-section,.form-section { margin: 24px 0; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; border: 2px solid var(--primary); }
+caption { padding: 8px; font-weight: 700; text-align: left; }
+th, td { padding: 12px; border: 1px solid #9ab9a2; text-align: left; vertical-align: top; }
+thead th { color: #fff; background: var(--primary); }
+tbody tr:nth-child(even) { background: #eaf3e9; }
+video { display: block; width: min(100%, 640px); height: auto; border: 2px solid var(--primary); background: #173024; border-radius: 5px; }
+.form-section form { max-width: 750px; }
+.form-row { display: grid; grid-template-columns: 190px 1fr; gap: 14px; align-items: start; padding: 9px 0; }
+.form-row label { font-weight: 700; padding-top: 8px; }
+.form-row input,.form-row select,.form-row textarea { display: block; width: 100%; padding: 10px; border: 1px solid #799987; border-radius: 4px; font: inherit; }
+.form-row button { justify-self: start; padding: 11px 23px; border: 0; border-radius: 4px; background: var(--primary); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.form-row button:hover { background: #105033; }
+@media (max-width: 760px) {
+  .detail-grid { grid-template-columns: 1fr; }
+  .info-grid { grid-template-columns: 1fr; }
+  .page-intro h1 { font-size: 1.65rem; }
+}
+@media (max-width: 430px) {
+  .form-row { grid-template-columns: 1fr; gap: 3px; }
+  .form-row label { padding-top: 0; }
+  .form-row span { display: none; }
+  .inner-main { padding: 8px 0; }
+}
